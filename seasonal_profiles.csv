@@ -1,0 +1,19 @@
+profile,birth_peak,birth_sd,spring_pct,autumn_pct
+Young-selective,305,15,16.4356,1.8946
+Young-selective,305,25,15.9358,1.9014
+Young-selective,305,45,14.913199999999998,2.298
+Young-selective,1,15,1.4444000000000001,2.562
+Young-selective,1,25,1.8268,4.4348
+Young-selective,1,45,4.2828,7.6824
+Young-selective,75,15,1.7461999999999998,28.471400000000003
+Young-selective,75,25,1.7357999999999998,26.1382
+Young-selective,75,45,1.7957999999999998,19.9494
+Settlement reference,305,15,15.557599999999999,10.2084
+Settlement reference,305,25,14.0902,9.6454
+Settlement reference,305,45,11.3978,8.379399999999999
+Settlement reference,1,15,10.1796,4.1086
+Settlement reference,1,25,11.4814,4.4784
+Settlement reference,1,45,11.6982,5.212
+Settlement reference,75,15,8.2256,3.0504
+Settlement reference,75,25,8.814,4.0782
+Settlement reference,75,45,9.139999999999999,6.1532

@@ -1,0 +1,13 @@
+# Source and claim register
+
+| Evidence | Source and locator | Status / use |
+| --- | --- | --- |
+| Taċ-Ċawla ageing profile | McLaughlin et al. (2020), *Economy, Environment and Resources in Prehistoric Malta*, FRAGSUS 2, ch. 9, Appendix A9.2.6, printed p. 715; Fig. 9.10. [Chapter](https://doi.org/10.17863/CAM.62631); [appendix text rendition](https://www.academia.edu/83948603/Appendix_to_Chapter_9). | Provisional text extraction; original page image not collated. Counts are ageing observations, not verified independent individuals. Adult category is open-ended. |
+| Six-site faunal inventory | Same chapter, Appendix A9.2 (individual table identifiers in CSV). | Provisional; discrepancies with summary tables retained, not used as mortality observations. In-Nuffara is Bronze Age. |
+| Mnajdra South rounded sightlines | Tore Lomsdalen (2013), *Is There Evidence of Intentionality of Sky Involvement in the Prehistoric Megalithic Sites of Mnajdra in Malta?*, MA dissertation, pp. 56–58. [PDF](https://repository.uwtsd.ac.uk/id/eprint/427/1/TORE%20LOMSDALEN.pdf). | Three published rounded measurements, encoded in `experiments.py`; tolerance and solar-centre correction are scenario assumptions. |
+| Tarxien altar deposit | Themistocles Zammit (1917), Museum Department Report 1915–16, “Megalithic Sanctuary at Hal Tarxien,” pp. E1–E4, especially E3. [Report](https://schmalta.mt/wp-content/uploads/2022/09/1915-1916.pdf). | Contextual primary testimony, not a quantitative mortality or season dataset. |
+| Alternative lambing seasons | Tornero et al. (2020), [Scientific Reports 10:12798](https://doi.org/10.1038/s41598-020-69576-w); Fabre et al. (2023), [JAS Reports 50:104037](https://doi.org/10.1016/j.jasrep.2023.104037). | Comparative evidence motivating birth-season sensitivity; no direct Maltese reproductive measurements. |
+| Orientation interpretation | Ventura and Agius (2017), [Journal of Skyscape Archaeology](https://www.um.edu.mt/library/oar/handle/123456789/102475); Barratt (2022), [Digital Applications in Archaeology and Cultural Heritage](https://doi.org/10.1016/j.daach.2022.e00229); Silva and Lomsdalen (2025), [Archaeological and Anthropological Sciences](https://doi.org/10.1007/s12520-025-02208-4). | Scholarly context; full multi-temple dataset not reproduced. |
+| Scheduling and provisioning | Explicit model definitions in `experiments.py`. | Synthetic observations and illustrative economic inputs. No historical measurements implied. |
+
+The complete bibliographic records belong to the article. This register links each numerical input and principal contextual witness to its source. No source scan is included.

@@ -1,0 +1,10 @@
+age_label,age_min_months,age_max_months,count,source,verification
+3,3,3,2,A9.2.6 p.715,provisional text extraction
+4,4,4,6,A9.2.6 p.715,provisional text extraction
+5,5,5,2,A9.2.6 p.715,provisional text extraction
+11-12,11,12,2,A9.2.6 p.715,provisional text extraction
+12-21,12,21,1,A9.2.6 p.715,provisional text extraction
+21-24,21,24,5,A9.2.6 p.715,provisional text extraction
+25-26,25,26,3,A9.2.6 p.715,provisional text extraction
+26-28,26,28,1,A9.2.6 p.715,provisional text extraction
+adult,,,5,A9.2.6 p.715,adult rows combined; total agrees with Figure 9.10 N=27
